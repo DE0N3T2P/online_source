@@ -1,0 +1,11 @@
+*.apk
+*.apks
+*.idsig
+*.jks
+*.keystore
+*.so
+*.dex
+build/
+dist/
+tmp/
+.DS_Store
