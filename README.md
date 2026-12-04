@@ -21,6 +21,7 @@
 - `module/build_native.ps1` —— NDK 构建脚本
 - `injector/` —— 免 root 注入器（Java + 打包脚本 + Manifest 补丁）
 - `docs/PROTOCOL.md` —— 房间协议
+- `docs/KNOWN-ISSUES.md` —— 已知问题（含深色切换后免root入口消失）
 
 ## 依赖说明
 
