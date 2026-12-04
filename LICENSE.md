@@ -1,27 +1,20 @@
-# 许可（非商用 + 相同方式共享）
+# 许可
 
-本项目代码采用 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International**
-（CC BY-NC-SA 4.0，SPDX: `CC-BY-NC-SA-4.0`）。
+## 代码
 
-你可以：
+本项目代码采用 **GNU General Public License v3.0**（GPL-3.0），完整文本见 `LICENSE`。
 
-- 复制、分发、修改本项目代码
-- 在**非商业**目的下使用
+你可以自由使用、修改、分发本代码，包括商业用途；但分发衍生作品时必须遵循 GPL-3.0
+（提供源代码、保留许可、相同方式共享）。GPL-3.0 本身不禁止商用。
 
-你必须：
+## 游戏包与游戏内容（不在本许可范围内）
 
-- 署名（保留本仓库与本许可）
-- **禁止商用**（不得用于商业目的、付费服务、商业产品）
-- **相同方式共享**：分发衍生作品时必须使用相同许可，并提供完整源代码
+- 本项目**不包含、不分发** Phigros 的 APK、曲目、曲绘、谱面或任何官方资源。
+- Phigros 及其内容的版权归鸽游（Pigeon Games）及各位原作者所有。
+- **官方游戏包和官方内容绝对不可用于商业用途**；本项目也不授予任何游戏内容的商业使用权。
+- 用户需自行导入其合法持有的游戏包；由此产生的风险由用户承担。
 
-完整法律文本：<https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode>
+## 第三方组件
 
-## 第三方例外
-
-本许可仅适用于本项目作者原创的代码。第三方组件（NPatch、smali/baksmali、MCTier/EasyTier 等）
-继续遵循其各自许可证；尤其 NPatch 为 GPLv3，不能对其附加非商用限制。
-详见 `NOTICE.md`。
-
-## 说明
-
-该许可带“非商用”限制，因此**不是 OSI 定义的开源许可证**。它是源码公开、非商用、相同方式共享。
+NPatch、smali/baksmali、BlackBox/NewBlackbox、MCTier/EasyTier、Android SDK/NDK 等
+继续遵循各自许可证，详见 `NOTICE.md`。GPL-3.0 与本项目代码兼容；第三方部分不因本项目而改变许可。
